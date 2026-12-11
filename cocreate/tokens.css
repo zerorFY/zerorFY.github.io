@@ -1,0 +1,18 @@
+:root {
+  --zeror-page: #F4F6FA;
+  --zeror-surface: #FFFFFF;
+  --zeror-ink: #182338;
+  --zeror-body: #4D5B70;
+  --zeror-muted: #637087;
+  --zeror-rule: #E1E6EF;
+  --zeror-card-border: #DFE5EF;
+  --zeror-primary: #3456D4;
+  --zeror-featured: #243E8C;
+  --zeror-on-featured: #FFFFFF;
+  --zeror-featured-muted: #D3DEF5;
+  --zeror-icon-surface: #EDF1FF;
+  --zeror-card-radius: 22px;
+  --zeror-hero-radius: 28px;
+  --zeror-card-shadow: 0 6px 22px #1a345908;
+  --zeror-hero-shadow: 0 12px 40px #20396108;
+}
