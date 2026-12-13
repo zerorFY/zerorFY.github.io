@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zeror · Ferrari SF-25 机械拆解</title><meta name="author" content="Zeror"><link rel="icon" href="zeror.png?v=1b23d50289d3">
+<link rel="canonical" href="https://zeror.ca/SF25/">
+<meta name="description" content="Zeror 制作的 Ferrari SF-25 三维交互拆解，旋转查看迈阿密站 44 号涂装、空气动力学组件、刹车、悬挂和发动机。">
+<meta property="og:title" content="Zeror · Ferrari SF-25 三维交互拆解">
+<meta property="og:image" content="https://zeror.ca/SF25/preview.png?v=15cee932d4c5">
+<link rel="stylesheet" href="viewer.css?v=3aeb2f41448e"><body class="busy">
+<header><div class="zeror-brand"><img src="zeror.png?v=1b23d50289d3" alt=""><div><span>Zeror</span><h1>Ferrari SF-25</h1></div></div><nav id="modes"></nav><div class="tools"><button id="spin">自动旋转</button><button id="reset">复位</button></div></header>
+<main><section><div id="assemblies" hidden aria-label="气动总成"></div><div id="stage"><div id="loading">正在载入车体几何…</div><div id="hint">拖动旋转 · 滚轮缩放 · 右键平移 · 单击高亮</div><div class="hud"><div class="seg" id="finish"><button id="race">涂装</button><button id="clay">灰模</button></div><div class="seg" id="views"><button>斜视</button><button>正面</button><button>侧面</button><button>俯视</button></div></div>
+<button id="focus" hidden></button><div class="zoom"><button id="minus" aria-label="缩小">−</button><button id="fit">适配</button><button id="plus" aria-label="放大">+</button></div></div>
+<footer><button id="play">▶ 拆解</button><input id="progress" aria-label="拆解进度" type="range" min="0" max="1000" value="0"><output id="percent">0%</output><select id="speed" aria-label="速度"><option value=".25">0.25×</option><option value=".5" selected>0.5×</option><option value="1">1×</option></select><button id="back">合拢</button></footer></section>
+<aside><div class="meta" id="kind"></div><div class="titlebar"><h2 id="title"></h2><button id="all">全部零件</button></div><p id="desc"></p><div id="parts"></div><p id="note" aria-live="polite"></p><button id="info">模型来源与说明 ↗</button></aside></main>
+<dialog id="picker"><div class="titlebar"><h2>选择部件</h2><button id="close">关闭</button></div><div id="grid"></div></dialog>
+<dialog id="about"><h2>模型来源与说明</h2><p>交互展示制作 · Zeror</p><p>Ferrari SF-25 · Abu Saif，<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">CC BY 4.0</a>。通过 <a href="https://github.com/jklin6632-dot/f1-aero" target="_blank">F1 Aero</a> 获取，已分组、拆分贴花、调整底板，并加入灰模与 44 号涂装切换。</p><p>涂装依据第三方模型随附的 2025 迈阿密站 44 号版本，<a href="https://www.formula1.com/en/latest/article/gallery-ferrari-reveal-special-co-designed-livery-for-miami-grand-prix.bIA2nDHqo3SYRp150gl00" target="_blank" rel="noopener">查看 F1 图集</a>。整车已平滑侧箱下方的底板边缘。近景单独展示相应总成，补建的制动组件、悬挂内侧机构和 V6 内部依据公开构型绘制。内部尺寸、零件数量和展开方向用于教学展示。</p><p>图形引擎 Three.js · MIT。<a href="licenses.txt" target="_blank" rel="noopener">署名与许可</a>。本展示由 Zeror 独立制作，与车队无隶属关系。</p><button onclick="this.parentNode.close()">关闭</button></dialog>
+<noscript>请启用 JavaScript 查看三维模型。</noscript><script src="three.min.js?v=170c6789f432"></script><script src="viewer.js?v=92590ffaf45c"></script></body></html>
